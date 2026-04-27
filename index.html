@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pola figur </title>
+    <link rel="stylesheet" href="styl.css">
+
+</head>
+<body>
+    <header>
+        <h2>Pola figur płaskich</h2>
+    </header>
+
+    <main>
+        <nav>
+            <h3>MENU</h3>
+            <ul>
+                <li><a href="index.html">Prostokąt i trójkąt</a></li>
+                <li><a href="kolo.html">Okrąg i Koło</a></li>
+            </ul>
+        </nav>
+
+        <div>
+            <img src="1d.bmp" alt="Figura" id="DuzyObraz">
+            <br>
+            <img src="1m.bmp" alt="Wybierz trójkąt" class="Wybierz" onclick="WybierzTrojkat()">
+            <img src="2m.bmp" alt="Wybierz prostokąt" class="Wybierz" onclick="wybierzprostokat()">
+
+        </div>
+
+        <aside>
+            <h3>pole prostokąta / pole trójkąta</h3>
+            <label for="a">Bok prostokąta / podstawa trójkąta :</label><br>
+            <input type="number" id="a" min="0"><br>
+            <label for="b">Drugi bok prostokąta / wysokość trójkąta :</label>
+            <input type="number" id="b" min="0"><br>
+            <button type="button" onclick="obliczpole()">Oblicz</button>
+            <p id="Wynik">  </p>
+        </aside>
+    </main>
+
+    <footer>Autor : Daniel</footer>
+    
+    
+</body>
+</html>
